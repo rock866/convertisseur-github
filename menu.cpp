@@ -4,6 +4,7 @@ int menu()
 {
  int choix = 0;
  std::cout << "\n=== Outils mathématiques ===\n";
+ std::cout << "2. Racine carrée\n";
  // [menu]
  std::cout << "0. Quitter\n";
  std::cout << "Votre choix : ";

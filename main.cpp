@@ -1,5 +1,6 @@
 #include <iostream>
 #include "menu.h"
+#include "racine.h"
 // [includes]
 int main()
 {
@@ -17,6 +18,9 @@ int main()
  break;
  switch (choix)
  {
+	case 2:
+		std::cout << "racine carrée de " << valeur << " = " << racine_carree(valeur) << "\n";
+		break;
  // [conversions]
 default:
  std::cout << "Conversion pas encore disponible\n";
