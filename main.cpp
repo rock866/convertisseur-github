@@ -2,6 +2,7 @@
 #include "menu.h"
 #include "carre.h"
 #include "racine.h"
+#include "cube.h"
 // [includes]
 int main()
 {
@@ -24,6 +25,9 @@ int main()
 			break;
 		case 2:
 			std::cout << "racine carrée de " << valeur << " = " << racine_carree(valeur) << "\n";
+			break;
+		case 3:
+			std::cout << "cube de " << valeur << " = " << cube(valeur) << "\n";
 			break;
 			// [conversions]
 		default:
