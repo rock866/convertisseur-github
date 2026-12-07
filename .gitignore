@@ -1,3 +1,4 @@
 outils
+build
 *.o
 *.exe
